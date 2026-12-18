@@ -301,3 +301,55 @@ footer small {
         padding: 100px 7%;
     }
 }
+/* HERO VISUAL DESIGN */
+
+.hero {
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 35px rgba(0, 0, 0, 0.015),
+        0 0 0 75px rgba(0, 0, 0, 0.015);
+}
+
+.hero::after {
+    content: "MISUNG";
+    position: absolute;
+    right: 13%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 85px;
+    font-weight: 800;
+    letter-spacing: 12px;
+    color: rgba(0, 0, 0, 0.035);
+}
+
+@media (max-width: 900px) {
+    .hero::before,
+    .hero::after {
+        display: none;
+    }
+}
+.product-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 4px;
+    margin-top: 20px;
+background-color: #f7f7f7;
+aspect-ratio: 16 / 9;}
